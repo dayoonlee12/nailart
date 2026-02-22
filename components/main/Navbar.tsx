@@ -20,7 +20,9 @@ export default function Navbar() {
     >
       {/* Logo + Text */}
       <Link href="/" className="flex items-center gap-2.5">
-        <Image src="/logo.png" alt="Thumbart logo" width={28} height={28} className="rounded-md" />
+        <div className="flex items-center justify-center w-10 h-10 rounded-lg bg-white/90">
+          <Image src="/logo2.png" alt="Thumbart logo" width={32} height={32} />
+        </div>
         <span className="text-white font-semibold text-base tracking-tight">
           Thumbart <span className="text-red-400">AI</span>
         </span>
@@ -42,7 +44,7 @@ export default function Navbar() {
 
       {/* Get Started Button */}
       <Link
-        href="#get-started"
+        href="/auth"
         className="px-4 py-2 rounded-lg bg-red-500 hover:bg-red-600 text-white text-sm font-semibold transition-all duration-150 hover:scale-105 shadow-md shadow-red-500/20"
       >
         Get Started

@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 
 const fadeUp = (delay: number) => ({
   initial: { opacity: 0, y: 32 },
@@ -79,9 +80,9 @@ export default function HeroSection() {
 
       {/* CTA Buttons */}
       <motion.div {...fadeUp(0.3)} className="flex flex-col sm:flex-row gap-3 mb-16">
-        <button className="px-8 py-4 rounded-xl bg-red-500 hover:bg-red-600 text-white font-semibold text-base transition-all duration-200 hover:scale-105 shadow-lg shadow-red-500/30">
+        <Link href="/auth" className="px-8 py-4 rounded-xl bg-red-500 hover:bg-red-600 text-white font-semibold text-base transition-all duration-200 hover:scale-105 shadow-lg shadow-red-500/30">
           무료로 시작하기
-        </button>
+        </Link>
         <button className="px-8 py-4 rounded-xl border border-white/20 bg-white/5 hover:bg-white/10 text-white font-semibold text-base transition-all duration-200 backdrop-blur-sm">
           예시 보기 →
         </button>
